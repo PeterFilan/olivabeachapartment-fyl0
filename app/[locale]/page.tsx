@@ -6,7 +6,6 @@ import GalleryPreview from "@/components/sections/GalleryPreview";
 import Resort from "@/components/sections/Resort";
 import Pricing from "@/components/sections/Pricing";
 import Availability from "@/components/sections/Availability";
-import BookingForm from "@/components/sections/BookingForm";
 
 export default function Home() {
   return (
@@ -18,7 +17,6 @@ export default function Home() {
       <Resort />
       <Pricing />
       <Availability />
-      <BookingForm />
       <Footer />
     </main>
   );

@@ -19,7 +19,6 @@ export default function Header() {
         { href: `/${locale}/gallery`, label: t("gallery") },
         { href: `/${locale}/location`, label: t("location") },
         { href: `/${locale}#availability`, label: t("availability") },
-        { href: `/${locale}#booking`, label: t("booking") },
         { href: `/${locale}/contact`, label: t("contact") }, // Dedicated contact page
     ];
 
